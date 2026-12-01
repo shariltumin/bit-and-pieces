@@ -66,3 +66,9 @@ In Python, default arguments are values assigned to parameters when a function i
 
 The best way to learn is to try for yourself. Have a look at the test script `test.py` as a start. Understand it, modify it, and soon you will have all under control.
 
+---
+
+Peter commented:
+> "Mutable Default Trap" is overly prescriptive. Using a list as a default is a useful technique so long as its behavior is understood.
+
+I agree, and to make things a bit clearer please take a look at `test_array_param.py`.
