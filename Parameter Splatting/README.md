@@ -75,7 +75,7 @@ I agree, and to make things a bit clearer please take a look at `test_array_para
 
 ---
 
-Caviet: To get back RAM from the "private" buffer, you need to delete all the references to the function, which can be tricky. GC can't free the buffer by using the 'gc.collect()' method as long as there is a reference to the function.
+Caveat: To get back RAM from the "private" buffer, you need to delete all the references to the function, which can be tricky. GC can't free the buffer by using the 'gc.collect()' method as long as there is a reference to the function.
 
 ```
 import sys
